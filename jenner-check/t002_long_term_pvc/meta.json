@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_long_term_pvc",
+  "source_file": "Analysis00.sas",
+  "source_blob_sha": "5c13cc936b2f75bc4c8e0f8bd3b4c60252a1938f",
+  "source_commit": "2363e0288484bcba1561f57465189ef8eb057cb8",
+  "notes": "Lines 69-121: long-term follow-up derivation. Walks longitudinal visits per patient in ATDATE order (retain + first./last.-by-group) to count portal vein thrombosis/stenosis flags and derive pvc_lt_type and hepatic_lt_compli. libname trans (private OneDrive path) replaced with a small synthetic work.ltfupage2 dataset with matching columns; recoding logic unmodified."
+}

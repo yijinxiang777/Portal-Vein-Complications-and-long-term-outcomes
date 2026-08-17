@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_short_term_pvc",
+  "source_file": "Analysis00.sas",
+  "source_blob_sha": "5c13cc936b2f75bc4c8e0f8bd3b4c60252a1938f",
+  "source_commit": "2363e0288484bcba1561f57465189ef8eb057cb8",
+  "notes": "Lines 147-201: short-term (30-day) follow-up derivation, mirroring t002's long-term logic. Walks early follow-up visits per patient in FASDTTP order (retain + first./last.-by-group) to count portal vein thrombosis/stenosis flags and derive pvc_st_type and hepatic_st_compli. libname trans (private OneDrive path) replaced with a small synthetic work.efupage1 dataset with matching columns; recoding logic unmodified."
+}

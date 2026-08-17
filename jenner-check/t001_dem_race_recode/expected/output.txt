@@ -1,0 +1,152 @@
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+REGETHNI    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+1                   5     55.56            5        55.56
+2                   4     44.44            9       100.00
+
+                                        Cumulative    Cumulative
+race_multi    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+125                   1     50.00            1        50.00
+135                   1     50.00            2       100.00
+
+                                                       Cumulative    Cumulative
+race                         Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------------
+Native Alaskan/Amer Ind              1      9.09            1         9.09
+Asian                                1      9.09            2        18.18
+Black/AfricanAmerican                2     18.18            4        36.36
+Native Hawaii/Pacific Isl            1      9.09            5        45.45
+White                                3     27.27            8        72.73
+Other race                           1      9.09            9        81.82
+Mixed Race                           2     18.18           11       100.00
+
+Table of race by REGNATIV
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+race                    |         1 |      Total
+------------------------+-----------+-----------
+Native Alaskan/Amer Ind |         1 |          1
+                        |    100.00 |     100.00
+                        |    100.00 |     100.00
+                        |    100.00 |     100.00
+------------------------+-----------+-----------
+Total                   |         1 |          1
+
+
+Table of race by REGASIAN
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+race       |         1 |      Total
+-----------+-----------+-----------
+Asian      |         1 |          1
+           |     50.00 |      50.00
+           |    100.00 |     100.00
+           |     50.00 |      50.00
+-----------+-----------+-----------
+Mixed Race |         1 |          1
+           |     50.00 |      50.00
+           |    100.00 |     100.00
+           |     50.00 |      50.00
+-----------+-----------+-----------
+Total      |         2 |          2
+
+
+Table of race by REGBLACK
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+race                  |         1 |      Total
+----------------------+-----------+-----------
+Black/AfricanAmerican |         2 |          2
+                      |     66.67 |      66.67
+                      |    100.00 |     100.00
+                      |     66.67 |      66.67
+----------------------+-----------+-----------
+Mixed Race            |         1 |          1
+                      |     33.33 |      33.33
+                      |    100.00 |     100.00
+                      |     33.33 |      33.33
+----------------------+-----------+-----------
+Total                 |         3 |          3
+
+
+Table of race by REGHAWII
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+race                      |         1 |      Total
+--------------------------+-----------+-----------
+Native Hawaii/Pacific Isl |         1 |          1
+                          |    100.00 |     100.00
+                          |    100.00 |     100.00
+                          |    100.00 |     100.00
+--------------------------+-----------+-----------
+Total                     |         1 |          1
+
+
+Table of race by REGWHITE
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+race       |         1 |      Total
+-----------+-----------+-----------
+White      |         3 |          3
+           |     60.00 |      60.00
+           |    100.00 |     100.00
+           |     60.00 |      60.00
+-----------+-----------+-----------
+Mixed Race |         2 |          2
+           |     40.00 |      40.00
+           |    100.00 |     100.00
+           |     40.00 |      40.00
+-----------+-----------+-----------
+Total      |         5 |          5
+
+
+Table of race by REGOTH
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+race       |         1 |      Total
+-----------+-----------+-----------
+Other race |         1 |          1
+           |    100.00 |     100.00
+           |    100.00 |     100.00
+           |    100.00 |     100.00
+-----------+-----------+-----------
+Total      |         1 |          1
+
+
+Table of race by REGMULT
+
+Frequency
+Row Pct
+Col Pct
+
+race |      Total
+-----+-----------
+Total |          0
+

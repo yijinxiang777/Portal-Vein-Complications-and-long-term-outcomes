@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_dem_race_recode",
+  "source_file": "Analysis00.sas",
+  "source_blob_sha": "5c13cc936b2f75bc4c8e0f8bd3b4c60252a1938f",
+  "source_commit": "2363e0288484bcba1561f57465189ef8eb057cb8",
+  "notes": "Lines 5-59: proc format for race/diagnosis labels + the dem_rc recoding step that derives age-in-months, a single race category from seven SPLIT-registry race indicator flags, a multi-race flag, and an AA/non-AA category. libname trans (private OneDrive path) replaced with a small synthetic work.dem dataset with matching columns; recoding logic unmodified."
+}

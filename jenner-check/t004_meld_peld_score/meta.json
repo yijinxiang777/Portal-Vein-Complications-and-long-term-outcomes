@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_meld_peld_score",
+  "source_file": "Analysis00.sas",
+  "source_blob_sha": "5c13cc936b2f75bc4c8e0f8bd3b4c60252a1938f",
+  "source_commit": "2363e0288484bcba1561f57465189ef8eb057cb8",
+  "notes": "Lines 5-24 (proc format) + 212-302: transplant-characteristics derivation. Merges transplant record with recoded demographics by PROJID, derives diagnosis category, donor race, ABO match, liver/transplant type, then computes pediatric MELD (age >=12yrs) and PELD (age <12yrs) scores via the source's log-linear formulas. libname trans (private OneDrive path) replaced with small synthetic work.tpp_raw and work.dem_rc datasets with matching columns; scoring formulas and category logic unmodified."
+}
