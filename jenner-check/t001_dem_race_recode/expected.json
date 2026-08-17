@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T17:35:00Z",
+  "_captured_run_id": "r_fcfa429e5f954bd89797f0bc57b869f6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote dem_rc (12 rows, 16 columns).",
+    "NOTE: FORMAT race defined (7 ranges).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,45 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA efupage1
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote efupage1 (12 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=efupage1
+
+NOTE: Read 12 rows from efupage1.
+NOTE: Wrote efupage1 (12 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA short_term_pre
+
+
+NOTE: Read 12 rows from efupage1.
+NOTE: Wrote short_term_pre (11 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA short_term
+
+
+NOTE: Read 11 rows from short_term_pre.
+NOTE: Wrote short_term (11 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=short_term
+
+NOTE: DATA short_term_last
+
+
+NOTE: Read 11 rows from short_term.
+NOTE: Wrote short_term_last (7 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T17:35:00Z",
+  "_captured_run_id": "r_301106e91aa04dbfbb2a244c19c31386",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote short_term (11 rows, 11 columns).",
+    "NOTE: Wrote short_term_last (7 rows, 5 columns).",
+    "NOTE: PROC SORT statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

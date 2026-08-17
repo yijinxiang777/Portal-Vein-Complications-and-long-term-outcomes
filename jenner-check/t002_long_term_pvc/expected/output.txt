@@ -1,0 +1,78 @@
+
+No observations in dataset.
+
+                                                   The FREQ Procedure
+
+Table of FVC by pvt_lt_count
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+FVC |         0 |         1 |      Total
+----+-----------+-----------+-----------
+1   |         5 |         2 |          7
+    |     41.67 |     16.67 |      58.33
+    |     71.43 |     28.57 |     100.00
+    |     55.56 |     66.67 |      58.33
+----+-----------+-----------+-----------
+2   |         4 |         1 |          5
+    |     33.33 |      8.33 |      41.67
+    |     80.00 |     20.00 |     100.00
+    |     44.44 |     33.33 |      41.67
+----+-----------+-----------+-----------
+Total |         9 |         3 |         12
+
+
+Table of FVC by pvs_lt_count
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+FVC |         0 |         1 |      Total
+----+-----------+-----------+-----------
+1   |         6 |         1 |          7
+    |     50.00 |      8.33 |      58.33
+    |     85.71 |     14.29 |     100.00
+    |     60.00 |     50.00 |      58.33
+----+-----------+-----------+-----------
+2   |         4 |         1 |          5
+    |     33.33 |      8.33 |      41.67
+    |     80.00 |     20.00 |     100.00
+    |     40.00 |     50.00 |      41.67
+----+-----------+-----------+-----------
+Total |        10 |         2 |         12
+
+                                                   The FREQ Procedure
+
+                                         Cumulative    Cumulative
+pvc_lt_type    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+both                   1     33.33            1        33.33
+pvs                    1     33.33            2        66.67
+pvt                    1     33.33            3       100.00
+
+                                               Cumulative    Cumulative
+hepatic_lt_compli    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------
+0                            5     83.33            5        83.33
+1                            1     16.67            6       100.00
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+pvt_lt    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+1                 2    100.00            2       100.00
+
+                                    Cumulative    Cumulative
+pvs_lt    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+1                 2    100.00            2       100.00
+
+                                    Cumulative    Cumulative
+pvc_lt    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+1                 3    100.00            3       100.00
