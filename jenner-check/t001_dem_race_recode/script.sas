@@ -5,10 +5,30 @@
    African-American vs non-African-American category. Original code read the
    private SPLIT registry via `libname trans "C:\...\In_data"` and wrote back
    to `trans.dem_rc`. Here the two libnames are replaced by a small mock
-   `work.dem` DATASET with the same columns (REGNATIV/REGASIAN/REGBLACK/
-   REGHAWII/REGWHITE/REGOTH/REGMULT/REGETHNI/TBIRTHDT), and the output target
-   is `work.dem_rc` instead of `trans.dem_rc`. All recoding logic, the format
+   `work.dem` DATASET (below) built inline with the same columns
+   (REGNATIV/REGASIAN/REGBLACK/REGHAWII/REGWHITE/REGOTH/REGMULT/REGETHNI/
+   TBIRTHDT), with entirely synthetic row values, and the output target is
+   `work.dem_rc` instead of `trans.dem_rc`. All recoding logic, the format
    definitions, and the two proc freq checks are unmodified from the source. */
+
+data dem;
+  length REGNATIV REGASIAN REGBLACK REGHAWII REGWHITE REGOTH REGMULT REGETHNI $1;
+  input PROJID $ REGNATIV $ REGASIAN $ REGBLACK $ REGHAWII $ REGWHITE $ REGOTH $ REGMULT $ REGETHNI $ TBIRTHDT;
+  datalines;
+S001 . . . . 1 . . 2 -1826
+S002 . . 1 . . . . 1 -912
+S003 . 1 . . . . . 3 -3652
+S004 . . . . . . . 1 -60
+S005 1 . . . . . . 2 -4383
+S006 . . 1 . 1 . . 1 -1200
+S007 . . . . 1 . . 3 -2555
+S008 . . . 1 . . . 2 -730
+S009 . . . . . 1 . 1 -1095
+S010 . 1 . . 1 . . 2 -2920
+S011 . . 1 . . . . 3 -180
+S012 . . . . 1 . . 1 -3285
+;
+run;
 
 proc format;
 value race 1 = 'Native Alaskan/Amer Ind'
